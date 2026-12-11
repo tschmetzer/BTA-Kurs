@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radwerk Mitte – das nette Radwerk</title>
+  <meta name="description" content="Radwerk Mitte: Fahrradladen mit Werkstatt und Dienstradleasing für Firmen, Kliniken und Kommunen.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#start" aria-label="Radwerk Mitte, zur Startseite">
+        <!-- TODO: Logo-Datei img/radwerk-mitte-wortmarke-icon.svg von Merle bzw. Kursordner liefern, dann hier als <img> einsetzen -->
+        <span class="logo__placeholder">Radwerk Mitte <small>(TODO: Logo-SVG)</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+      <nav class="nav" id="nav" aria-label="Hauptnavigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#privat">Privatkundschaft</a></li>
+          <li><a class="nav__link" href="#firmen">Für Firmen</a></li>
+          <li><a class="nav__link" href="#team">Team</a></li>
+          <li><a class="nav__link" href="#kontakt">Kontakt</a></li>
+          <li><a class="button button--small" href="#shop-url" target="_blank" rel="noopener">Zum Shop</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--light hero" id="start" aria-labelledby="start-title">
+      <div class="container hero__inner">
+        <p class="eyebrow">Radwerk Mitte · das nette Radwerk</p>
+        <h1 id="start-title" class="hero__title">Gute Räder, gute Werkstatt, gute Nachbarschaft.</h1>
+        <p class="hero__text">Wir sind Ihr Fahrradladen vor Ort. Privat finden Sie bei uns Beratung, Räder und Reparatur. Firmen, Kliniken und Kommunen unterstützen wir beim Dienstradleasing.
+          <span class="todo">TODO: Text mit Merle abstimmen, konkretes Detail zum Standort ergänzen.</span></p>
+        <div class="hero__actions">
+          <a class="button" href="#firmen">Dienstrad anfragen</a>
+          <a class="button button--ghost" href="#privat">Angebote für Privatkundschaft</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grey" id="privat" aria-labelledby="privat-title">
+      <div class="container">
+        <h2 id="privat-title" class="section__title">Für Privatkundschaft</h2>
+        <p class="section__lead">Hier finden Sie, was Radwerk für Sie tut.
+          <span class="todo">TODO: Funktionsliste der alten Seite von Merle, damit nichts verloren geht.</span></p>
+        <ul class="cards">
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8L8 5H6"/></svg>
+            <h3 class="card__title">Räder</h3>
+            <p class="card__text">TODO: Sortiment und Beratung beschreiben.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3l9-9a4 4 0 0 0-2-2z"/></svg>
+            <h3 class="card__title">Werkstatt</h3>
+            <p class="card__text">TODO: Reparatur und Inspektion, Termine, Dauer.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11h11l2-8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            <h3 class="card__title">Online-Shop</h3>
+            <p class="card__text">Zubehör und mehr bestellen Sie in unserem Shop.</p>
+            <a class="button" id="shop-url" href="#privat" target="_blank" rel="noopener">Zum Shop</a>
+            <p class="card__text"><span class="todo">TODO: Shop-Adresse eintragen.</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--light" id="firmen" aria-labelledby="firmen-title">
+      <div class="container">
+        <h2 id="firmen-title" class="section__title">Dienstrad für Firmen, Kliniken und Kommunen</h2>
+        <p class="section__lead">Erste Informationen für Ihre Entscheidung. Wir beraten Sie persönlich und aus der Nähe.</p>
+        <ul class="cards">
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            <h3 class="card__title">Leasing</h3>
+            <p class="card__text">So läuft Dienstradleasing mit Radwerk ab. TODO: Ablauf und Partner von Merle.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3 3 0 0 0-5 1.5c0 3 5 1.5 5 4.5a3 3 0 0 1-5 1M12 6v2M12 16v2"/></svg>
+            <h3 class="card__title">Kosten</h3>
+            <p class="card__text">TODO: Konditionen von Merle. Keine Preise ohne Freigabe.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3l9-9a4 4 0 0 0-2-2z"/></svg>
+            <h3 class="card__title">Wartung</h3>
+            <p class="card__text">TODO: Wartungsangebote von Merle.</p>
+          </li>
+        </ul>
+        <div class="callout">
+          <h3 class="callout__title">Sprechen wir über Ihr Dienstradangebot</h3>
+          <p>Schreiben Sie uns kurz, wer Sie sind und wie viele Beschäftigte Sie haben. Wir melden uns persönlich.</p>
+          <a class="button button--accent" href="mailto:TODO@radwerk.example?subject=Anfrage%20Dienstradleasing">Beratung anfragen</a>
+          <p class="callout__note"><span class="todo">TODO: Mailadresse klären (mailto, Formular-Dienst oder Telefon).</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grey" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <h2 id="team-title" class="section__title">Die Menschen hinter Radwerk</h2>
+        <p class="section__lead">Bei uns kennen Sie die Gesichter. <span class="todo">TODO: Team, Fotos (mit Alternativtext) und Geschichte von Merle.</span></p>
+        <div class="photo-placeholder" role="img" aria-label="Platzhalter für Teamfoto in der Werkstatt">Platzhalter: Teamfoto</div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="container contact">
+        <div>
+          <h2 id="kontakt-title" class="section__title">Kontakt und Anfahrt</h2>
+          <address class="contact__address">
+            Radwerk Mitte<br>
+            <span class="todo">TODO: Straße, PLZ, Ort</span><br>
+            <span class="todo">TODO: Telefon und E-Mail</span>
+          </address>
+          <p><a href="#kontakt">Route planen</a> <span class="todo">TODO: Link zu Kartendienst, keine eingebettete Karte.</span></p>
+        </div>
+        <div>
+          <h3 class="contact__subtitle">Öffnungszeiten</h3>
+          <p class="todo">TODO: Öffnungszeiten von Merle. Status „Geöffnet“ später mit Icon und Wort anzeigen.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <p>© Radwerk Mitte (fiktive Übungsfirma)</p>
+      <ul class="footer__list">
+        <li><a href="#footer">Impressum</a> <span class="todo">TODO</span></li>
+        <li><a href="#footer">Datenschutz</a> <span class="todo">TODO</span></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
