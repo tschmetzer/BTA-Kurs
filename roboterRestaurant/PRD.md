@@ -36,7 +36,8 @@ Ein One-Pager (eine `index.html`) mit:
 - [ ] Ein Einwilligungshinweis (DSGVO) steht beim Formular.
 - [ ] Eine ungültige E-Mail-Adresse wird abgelehnt.
 - [ ] Nach dem Absenden erscheint eine Bestätigungsmeldung.
-- [ ] Ein Test-Eintrag kommt beim Formular- oder Newsletter-Dienst an (Einträge werden verarbeitet).
+- [ ] Ein Klick auf den Button öffnet das E-Mail-Programm mit einer vorbereiteten Anmeldung an die Empfängeradresse.
+- [ ] Ein Test-Eintrag kommt als E-Mail im Postfach an (Einträge werden verarbeitet).
 
 ### Qualität
 - [ ] Die Seite ist am Handy und am Desktop lesbar, ohne seitliches Scrollen.
@@ -52,5 +53,5 @@ Ein One-Pager (eine `index.html`) mit:
 - Bildquelle (vorhanden, KI-generiert oder Platzhalter)
 - Konkretes Sortiment
 - Welche Händlervorteile sind belegbar?
-- Welcher externe Dienst nimmt die E-Mail-Adressen entgegen? (Reines HTML hat kein Backend.)
+- Empfängeradresse für die Newsletter-Mails (Lösung: `mailto:`-Link, Anmeldungen landen im Postfach)
 - Inhalt von Datenschutzerklärung und Impressum
