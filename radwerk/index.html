@@ -137,5 +137,57 @@
       </ul>
     </div>
   </footer>
+
+  <!-- Chatbot (n8n), Button unten links, Stil nach design.md -->
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+  <style>
+    #n8n-chat {
+      --chat--color-primary: #1f5fbf;
+      --chat--color-primary-shade-50: #174a95;
+      --chat--color-primary-shade-100: #174a95;
+      --chat--color-secondary: #1f5fbf;
+      --chat--color-white: #ffffff;
+      --chat--color-light: #f5f7fa;
+      --chat--color-dark: #0a1424;
+      --chat--border-radius: 4px;
+      --chat--font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      --chat--header--background: #0a1424;
+      --chat--header--color: #ffffff;
+      --chat--message--bot--background: #f5f7fa;
+      --chat--message--bot--color: #0a1424;
+      --chat--message--user--background: #1f5fbf;
+      --chat--message--user--color: #ffffff;
+      --chat--toggle--background: #1f5fbf;
+      --chat--toggle--hover--background: #174a95;
+      --chat--toggle--active--background: #174a95;
+      --chat--toggle--color: #ffffff;
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+    /* Standard ist rechts unten: nach links unten verschieben, ohne Schatten */
+    #n8n-chat .chat-window-toggle,
+    #n8n-chat .chat-window-wrapper { right: auto; left: 1rem; box-shadow: none; }
+    #n8n-chat .chat-window { border: 1px solid #d5dbe5; box-shadow: none; }
+  </style>
+  <div id="n8n-chat"></div>
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+    createChat({
+      webhookUrl: 'https://ki-bta.app.n8n.cloud/webhook/2b1eb0f8-8be3-4916-9c08-c30ae34cff11/chat',
+      target: '#n8n-chat',
+      mode: 'window',
+      defaultLanguage: 'de',
+      initialMessages: ['Hallo! Ich bin der Chatbot von Radwerk Mitte. Wie kann ich Ihnen helfen?'],
+      i18n: {
+        de: {
+          title: 'Radwerk Mitte',
+          subtitle: 'Fragen? Wir helfen gern.',
+          footer: '',
+          getStarted: 'Neue Unterhaltung',
+          inputPlaceholder: 'Ihre Frage …',
+          closeButtonTooltip: 'Schließen'
+        }
+      }
+    });
+  </script>
 </body>
 </html>
